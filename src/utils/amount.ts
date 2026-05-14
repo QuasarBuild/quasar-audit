@@ -4,7 +4,7 @@
  * We use BigInt to prevent floating point inaccuracies.
  */
 
-const STROOP_MULTIPLIER = 10_000_000n;
+// const STROOP_MULTIPLIER = 10_000_000n;
 
 /**
  * Converts a string decimal amount to BigInt stroops.
